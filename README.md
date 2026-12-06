@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Andrei 👋
 
-<!--
-**andreicosmin3007/andreicosmin3007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Informationstechnik student at the **Wilhelm-Maybach-Schule** in Heilbronn, Germany, working toward my *Fachhochschulreife*.
 
-Here are some ideas to get you started:
+- **Currently building with:** C++, Python
+- **Learning & exploring:** HTML/Web basics, networking & PC hardware (also experimented with Godot / GDScript in the past)
+- **Languages:** German (B1), English (Advanced), Romanian (Native)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**A few projects I have in mind:**
+- **2D or 3D Video Game** – built from scratch to deepen my game logic and engine skills
+- **Local Network Photo Gallery** – a self-hosted web gallery where anyone on the local network can view, edit, and upload photos
+- **Daily Medication Reminder** – a simple, reliable reminder tool
+
+Feel free to check out my pinned repositories below!
