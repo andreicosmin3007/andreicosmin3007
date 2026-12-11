@@ -11,4 +11,3 @@ I'm an Informationstechnik student at the **Wilhelm-Maybach-Schule** in Heilbron
 - **Local Network Photo Gallery** – a self-hosted web gallery where anyone on the local network can view, edit, and upload photos
 - **Daily Medication Reminder** – a simple, reliable reminder tool
 
-Feel free to check out my pinned repositories below!
